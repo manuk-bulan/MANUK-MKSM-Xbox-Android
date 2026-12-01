@@ -33,6 +33,6 @@ Mods, help and updates: the [ALL MODDING PS2/WII/XBOX GAME](https://t.me/manukbu
 
 ## Support
 - Rangga Casper: [SociaBuzz](https://sociabuzz.com/racas/tribe)
-- Manuk Bulan: [Trakteer](https://trakteer.id/andriyanblaze/)
+- Manuk Bulan: [SociaBuzz](https://sociabuzz.com/manukbulan/tribe)
 
 *Mortal Kombat* is a trademark of Warner Bros. Entertainment Inc. This project is not affiliated with or endorsed by them.
