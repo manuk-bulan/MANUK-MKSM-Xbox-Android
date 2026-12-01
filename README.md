@@ -31,8 +31,4 @@ This is a fork of [**ShaolinMonks-Android**](https://github.com/RanggaCasper/Sha
 ## Community
 Mods, help and updates: the [ALL MODDING PS2/WII/XBOX GAME](https://t.me/manukbulanallmoddingameconsole) Telegram group.
 
-## Support
-- Rangga Casper: [SociaBuzz](https://sociabuzz.com/racas/tribe)
-- Manuk Bulan: [SociaBuzz](https://sociabuzz.com/manukbulan/tribe)
-
 *Mortal Kombat* is a trademark of Warner Bros. Entertainment Inc. This project is not affiliated with or endorsed by them.
