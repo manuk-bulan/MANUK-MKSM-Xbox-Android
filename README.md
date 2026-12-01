@@ -17,7 +17,7 @@ This is a fork of [**ShaolinMonks-Android**](https://github.com/RanggaCasper/Sha
 | `ManukShaolinMonks/Game` | the game files |
 | `ManukShaolinMonks/Mods/Gamedata_wad` | mods (each mod in its own folder) |
 | `ManukShaolinMonks/Savedata` | saves |
-| `ManukShaolinMonks/crash_log.txt` | written after a crash; include it when you report a problem |
+| `ManukShaolinMonks/Logs/crash_log.txt` | written after a crash; include it when you report a problem |
 
 ## Building
 Building requires a Windows PC. Put `default.xbe` (or the `.iso`) in `assets/`, then run `build_release.bat`. On the first run it installs the Android SDK, NDK and CMake on the same drive as the project. The signed APK and the build logs go to `outputapk/`.
