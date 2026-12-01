@@ -19,9 +19,6 @@ This is a fork of [**ShaolinMonks-Android**](https://github.com/RanggaCasper/Sha
 | `ManukShaolinMonks/Savedata` | saves |
 | `ManukShaolinMonks/Logs/crash_log.txt` | written after a crash; include it when you report a problem |
 
-## Building
-Building requires a Windows PC. Put `default.xbe` (or the `.iso`) in `assets/`, then run `build_release.bat`. On the first run it installs the Android SDK, NDK and CMake on the same drive as the project. The signed APK and the build logs go to `outputapk/`.
-
 ## Credits
 - [ShaolinMonks-Android](https://github.com/RanggaCasper/ShaolinMonks-Android) and [Black-Android](https://github.com/RanggaCasper/Black-Android) by **Rangga Casper**: the original port and Android host.
 - **Manuk Bulan**: the mod loader and the additions in this fork.
